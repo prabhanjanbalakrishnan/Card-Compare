@@ -15,6 +15,12 @@ export default function SiteHeader() {
             Find My Card
           </NavLink>
           <NavLink
+            to="/travel"
+            className={({ isActive }) => `nav-cta${isActive ? ' active' : ''}`}
+          >
+            Travel Cards
+          </NavLink>
+          <NavLink
             to="/compare"
             className={({ isActive }) => `nav-cta${isActive ? ' active' : ''}`}
           >

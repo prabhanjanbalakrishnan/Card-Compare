@@ -32,6 +32,9 @@ export default function Home({ cards }) {
         })}
       </div>
 
+      <Link to="/travel" className="compare-cta travel-cta">
+        See all travel cards →
+      </Link>
       <Link to="/compare" className="compare-cta">
         Compare cards across issuers →
       </Link>

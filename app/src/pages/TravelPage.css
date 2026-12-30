@@ -1,0 +1,196 @@
+.travel-intro {
+  margin-bottom: 1.6rem;
+}
+
+.travel-intro h1 {
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  font-weight: 700;
+  margin: 0 0 0.5rem;
+}
+
+.travel-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.travel-filter,
+.travel-sort select {
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  color: var(--ink);
+  background: var(--paper-raised);
+  border: 1px solid var(--rule-strong);
+  border-radius: 999px;
+  padding: 0.4rem 0.85rem;
+  cursor: pointer;
+}
+
+.travel-filter:hover {
+  border-color: var(--accent);
+}
+
+.travel-filter.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--paper);
+  font-weight: 600;
+}
+
+.travel-view {
+  margin-left: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.travel-sort {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+
+.travel-count,
+.travel-legend {
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+
+.travel-empty {
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+  background: var(--accent-soft);
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+}
+
+.travel-table {
+  min-width: 960px;
+}
+
+.travel-table thead th {
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  white-space: normal;
+  vertical-align: bottom;
+}
+
+/* Keep the card name in view while the perk columns scroll sideways. */
+.travel-table tr > :first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  width: 170px;
+  min-width: 170px;
+  background: var(--paper-raised);
+  border-right: 1px solid var(--rule);
+}
+
+.travel-table tbody tr.selected > * {
+  background: var(--accent-soft);
+}
+
+/* A bank heading spans the whole table, so only its label stays pinned. */
+.travel-table .travel-group > th {
+  position: static;
+  width: auto;
+  border-right: 0;
+  background: var(--paper);
+}
+
+.travel-group span {
+  position: sticky;
+  left: 1rem;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.6rem;
+}
+
+.travel-group a {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.travel-group a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.travel-group em {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+}
+
+.travel-card-button {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0;
+  font: inherit;
+  text-align: left;
+  color: var(--ink);
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.travel-card-button > span {
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.travel-card-button:hover > span {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.travel-card-button em {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+}
+
+.travel-rate,
+.travel-credits {
+  min-width: 150px;
+}
+
+.travel-table td.travel-rate,
+.travel-table td.travel-credits {
+  font-size: 0.82rem;
+}
+
+.travel-yes {
+  color: var(--good);
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.travel-none {
+  color: var(--ink-soft);
+}
+
+.travel-detail {
+  scroll-margin-top: 5rem;
+}
+
+@media (max-width: 760px) {
+  .travel-view {
+    margin-left: 0;
+  }
+
+  .travel-table tr > :first-child {
+    width: 130px;
+    min-width: 130px;
+  }
+}

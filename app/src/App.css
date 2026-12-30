@@ -109,6 +109,13 @@
     grid-template-columns: 1fr;
     gap: 0;
   }
+
+  /* Keep the three header buttons on one row on phones. */
+  .site-nav a.nav-cta {
+    font-size: 0.8rem;
+    padding: 0.4rem 0.7rem;
+    margin: 0;
+  }
 }
 
 .page {

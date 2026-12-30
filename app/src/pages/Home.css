@@ -88,6 +88,10 @@
   padding: 0.7rem 1.2rem;
 }
 
+.travel-cta {
+  margin: 0 0.75rem 0.75rem 0;
+}
+
 .compare-cta:hover {
   background: var(--accent-soft);
 }
