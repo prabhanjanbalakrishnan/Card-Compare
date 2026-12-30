@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "purpose": "DRAFT dataset for review before building the app. Compiled by AI agents researching official issuer pages (cross-checked with NerdWallet/The Points Guy/Bankrate/CNBC Select) on 2026-08-19. Do NOT treat as final — see 'flags' on each card for items worth a manual spot-check, and note that annual fees/perks change over time and welcome bonuses in particular are volatile promotional offers. Extended 2026-08-21 with 5 lower-tier, non-travel cards (Discover it Cash Back/Miles, TD Cash/Double Up/Clear) at the user's request. Apple Card added 2026-08-21 as a single-tier no-fee card. Extended 2026-11-02 with Chase's Freedom lineup (Freedom Rise, Freedom Unlimited, Freedom Flex), researched from Chase's own card pages and its Sept 2026 Freedom Flex press release. Extended 2026-11-09 with Bank of America Travel Rewards (the $0 entry tier already named in the BofA lineup), researched from Bankrate and CNBC reviews plus BofA's own page metadata. Extended 2026-11-09 with Citi Strata and Citi Strata Elite (completing the Citi Strata lineup), researched from Citi's own card pages plus Bankrate, One Mile at a Time, and Doctor of Credit; the Strata Premier transfer-partner list was widened to Citi's full ThankYou list at the same time. Extended 2026-11-09 with the no-fee Wells Fargo Autograph, so Wells Fargo now has a two-card comparison; researched from Wells Fargo's own card page plus point.me, AwardWallet, Bankrate, Cards and Points, and HelloSafe.",
+    "purpose": "DRAFT dataset for review before building the app. Compiled by AI agents researching official issuer pages (cross-checked with NerdWallet/The Points Guy/Bankrate/CNBC Select) on 2026-08-19. Do NOT treat as final — see 'flags' on each card for items worth a manual spot-check, and note that annual fees/perks change over time and welcome bonuses in particular are volatile promotional offers. Extended 2026-08-21 with 5 lower-tier, non-travel cards (Discover it Cash Back/Miles, TD Cash/Double Up/Clear) at the user's request. Apple Card added 2026-08-21 as a single-tier no-fee card. Extended 2026-11-02 with Chase's Freedom lineup (Freedom Rise, Freedom Unlimited, Freedom Flex), researched from Chase's own card pages and its Sept 2026 Freedom Flex press release. Extended 2026-11-09 with Bank of America Travel Rewards (the $0 entry tier already named in the BofA lineup), researched from Bankrate and CNBC reviews plus BofA's own page metadata. Extended 2026-11-09 with Citi Strata and Citi Strata Elite (completing the Citi Strata lineup), researched from Citi's own card pages plus Bankrate, One Mile at a Time, and Doctor of Credit; the Strata Premier transfer-partner list was widened to Citi's full ThankYou list at the same time. Extended 2026-11-09 with the no-fee Wells Fargo Autograph, so Wells Fargo now has a two-card comparison; researched from Wells Fargo's own card page plus point.me, AwardWallet, Bankrate, Cards and Points, and HelloSafe. Refreshed 2026-11-24 against the issuers' own card pages (fetched over HTTP): Amex, Chase, Capital One, Citi, Wells Fargo, Discover, Apple and TD's credit card hub were re-read and the stored figures corrected or expanded; Bank of America's card pages render with JavaScript and could not be read, so the three BofA cards are largely unchanged. Items still not confirmed on an issuer page are called out in each card's 'flags'.",
     "cardCount": 25
   },
   "cards": [
@@ -73,12 +73,13 @@
           ]
         },
         "coBrand": "Not a co-brand card itself; separate Amex Delta and Amex Hilton/Marriott co-brand families exist.",
-        "other": "Complimentary Hilton Honors Gold + Marriott Bonvoy Gold status; Fine Hotels + Resorts curated hotel program."
+        "other": "Complimentary Hilton Honors Gold and Marriott Bonvoy Gold Elite status, Leaders Club Sterling status; Fine Hotels + Resorts (1,900+ properties) and The Hotel Collection (1,400+ hotels) curated programs."
       },
       "perks": [
         {
           "name": "Fine Hotels + Resorts / Hotel Collection credit",
-          "value": "up to $300 semi-annually (~$600/yr)"
+          "value": "up to $300 semi-annually (~$600/yr)",
+          "note": "Prepaid Fine Hotels + Resorts or The Hotel Collection bookings via Amex Travel; The Hotel Collection requires a 2-night stay, and from Jan 1, 2027 Fine Hotels + Resorts bookings will too. Each booking also carries a $100 property credit and a room upgrade when available."
         },
         {
           "name": "Airline fee credit (one selected airline)",
@@ -94,8 +95,7 @@
         },
         {
           "name": "CLEAR Plus membership credit",
-          "value": "~$209-219/yr",
-          "note": "exact figure conflicts between sources, flagged"
+          "value": "up to $219/yr"
         },
         {
           "name": "Global Entry / TSA PreCheck credit",
@@ -107,11 +107,8 @@
         },
         {
           "name": "Digital entertainment credit",
-          "value": "up to $25/mo (~$300/yr)"
-        },
-        {
-          "name": "Equinox credit",
-          "value": "up to $300/yr"
+          "value": "up to $25/mo (~$300/yr)",
+          "note": "Disney+, ESPN streaming, Hulu, The New York Times, Paramount+, Peacock, The Wall Street Journal, YouTube Premium and YouTube TV; enrollment required"
         },
         {
           "name": "Walmart+ membership credit",
@@ -124,25 +121,80 @@
         {
           "name": "Oura Ring credit",
           "value": "up to $200/yr",
-          "note": "newer benefit, confirm still active"
+          "note": "Purchases at ouraring.com; enrollment required"
         },
         {
           "name": "Amex Global Lounge Collection",
-          "value": "1,550+ lounges: Centurion Lounges, Priority Pass Select, Delta Sky Club (10 visits/yr on eligible Delta flights), Escape Lounges, Plaza Premium, Lufthansa lounges"
+          "value": "1,550+ lounges, $850+ in annual value: Centurion Lounges, 10 Delta Sky Club visits/yr on eligible Delta flights, Priority Pass membership (enrollment required), other select partner lounges"
+        },
+        {
+          "name": "Fine Hotels + Resorts benefits",
+          "value": "1,900+ properties; average ~$550 value per 2-night stay",
+          "note": "Daily breakfast for two, room upgrade when available, $100 property credit, guaranteed 4pm checkout and 12pm check-in"
+        },
+        {
+          "name": "Leaders Club Sterling status",
+          "value": "Complimentary",
+          "note": "Leading Hotels of the World; 5% points bonus and 5 pre-arrival upgrades/yr; enrollment required"
+        },
+        {
+          "name": "Car rental privileges",
+          "value": "Premium status with Avis, Hertz and National",
+          "note": "Enrollment required"
+        },
+        {
+          "name": "Platinum Nights and Global Dining Access by Resy",
+          "note": "Reservations access at participating Resy restaurants; Resy profile required"
+        },
+        {
+          "name": "Amex Venue Collection",
+          "value": "10% back on stadium/arena concessions, up to $250/yr",
+          "note": "Enroll one card"
         },
         {
           "name": "No foreign transaction fees"
         },
         {
-          "name": "Travel insurance suite",
-          "note": "trip delay/cancellation, baggage, car rental — exact dollar caps not independently confirmed this pass"
+          "name": "Trip delay insurance",
+          "value": "up to $500/trip",
+          "note": "Delays of 6+ hours; 2 claims per 12 months"
+        },
+        {
+          "name": "Trip cancellation and interruption insurance",
+          "value": "up to $10,000/trip, $20,000 per card per 12 months"
+        },
+        {
+          "name": "Car rental loss and damage insurance",
+          "note": "Secondary coverage; not available for rentals in Australia, Italy or New Zealand"
+        },
+        {
+          "name": "Premium Global Assist Hotline",
+          "value": "24/7 emergency assistance when 100+ miles from home"
+        },
+        {
+          "name": "Cell phone protection",
+          "value": "up to $800/claim",
+          "note": "2 claims per 12 months, $50 deductible; phone line must be on a wireless bill paid with the card"
+        },
+        {
+          "name": "Return protection",
+          "value": "up to $300/item, $1,000/yr",
+          "note": "Within 90 days when the seller will not take the item back"
+        },
+        {
+          "name": "Purchase protection",
+          "value": "up to $10,000/purchase, $50,000/yr",
+          "note": "Covers theft and accidental damage for 90 days"
+        },
+        {
+          "name": "Extended warranty",
+          "value": "adds up to 1 year (on warranties of 5 years or less), up to $10,000/item, $50,000/yr"
         }
       ],
       "flags": [
-        "CLEAR+ credit exact amount: $219 vs $209 depending on source.",
-        "Oura Ring credit and Dunkin'-style newer perks should be reconfirmed as still live.",
-        "Whether Etihad is still a live transfer partner (reportedly cut June 30, 2026).",
-        "Car rental elite-status brand/tier specifics not independently confirmed.",
+        "Amex says Membership Rewards points transfer to 20 airline and hotel partners but its card page does not name them; the stored list (17 airlines + 3 hotels = 20) is unchanged. Etihad's status (reportedly cut June 30, 2026) could not be confirmed from Amex's own pages.",
+        "Equinox credit was removed 2026-11-24: it no longer appears in Amex's current benefit list for the card (19 travel, 7 dining/entertainment and 8 shopping/wellness benefits are listed).",
+        "Amex does not say which airlines/hotels the Avis/Hertz/National status tiers are; members see them after logging in.",
         "Amex Green Card was closed to new applicants July 2026 and renamed Classic Green — no longer something a new applicant can sign up for; kept in this lineup list for historical/reference accuracy only."
       ]
     },
@@ -165,6 +217,10 @@
       "pointsProgram": {
         "name": "Membership Rewards",
         "earningRates": [
+          {
+            "rate": "5x",
+            "category": "Prepaid hotels booked via AmexTravel.com or the Amex Travel App"
+          },
           {
             "rate": "4x",
             "category": "Restaurants worldwide",
@@ -222,40 +278,68 @@
           ]
         },
         "coBrand": "Not a co-brand card itself.",
-        "other": "Hertz Five Star complimentary status; The Hotel Collection curated program."
+        "other": "Hertz Five Star complimentary status; The Hotel Collection curated program (1,300+ hotels)."
       },
       "perks": [
         {
           "name": "Dining credit",
-          "value": "up to $120/yr ($10/mo)"
+          "value": "up to $120/yr ($10/mo)",
+          "note": "Grubhub (including Seamless), Buffalo Wild Wings, Five Guys, The Cheesecake Factory and Wonder; enrollment required"
         },
         {
           "name": "Resy credit",
-          "value": "up to $100/yr ($50 per half-year)"
+          "value": "up to $100/yr ($50 per half-year)",
+          "note": "Over 10,000 qualifying U.S. Resy restaurants; enrollment required"
         },
         {
           "name": "Dunkin' credit",
           "value": "up to $84/yr ($7/mo)",
-          "note": "confirm still active"
+          "note": "U.S. Dunkin' locations; enrollment required"
         },
         {
           "name": "Uber Cash",
-          "value": "$120/yr ($10/mo)"
+          "value": "$120/yr ($10/mo)",
+          "note": "Rides and orders with Uber in the U.S."
         },
         {
           "name": "Hotel Collection credit",
-          "value": "$100 on 2+ night bookings via Amex Travel"
+          "value": "$100 credit on 2+ night bookings via Amex Travel",
+          "note": "1,300+ upscale hotels; eligible charges vary by property"
         },
         {
           "name": "Hertz Five Star status"
         },
         {
           "name": "Trip delay insurance",
-          "value": "up to $300/trip"
+          "value": "up to $300/trip",
+          "note": "Delays of 12+ hours; 2 claims per 12 months"
         },
         {
           "name": "Baggage insurance",
-          "value": "up to $1,250 carry-on / $500 checked"
+          "value": "up to $1,250 carry-on / $500 checked",
+          "note": "Common-carrier fares paid with the card; secondary to the carrier's coverage"
+        },
+        {
+          "name": "Purchase protection",
+          "value": "up to $10,000/purchase, $50,000/yr",
+          "note": "Covers theft and accidental damage for 90 days"
+        },
+        {
+          "name": "Extended warranty",
+          "value": "adds up to 1 year (on warranties of 5 years or less), up to $10,000/item, $50,000/yr"
+        },
+        {
+          "name": "Car rental loss and damage insurance",
+          "note": "Secondary coverage; not available for rentals in Australia, Italy or New Zealand"
+        },
+        {
+          "name": "Global Assist Hotline",
+          "value": "24/7 emergency assistance when 100+ miles from home"
+        },
+        {
+          "name": "Amex Venue Collection",
+          "value": "10% back on stadium/arena concessions, up to $250/yr",
+          "note": "Enroll one card"
         },
         {
           "name": "No foreign transaction fees"
@@ -267,7 +351,7 @@
       ],
       "flags": [
         "Welcome bonus not captured — treat as a live/rotating promotional figure to fetch at build time.",
-        "20 transfer partners is Amex's own figure; Etihad's post-June-2026 status is uncertain.",
+        "Amex says Membership Rewards points transfer to 20 airline and hotel partners but its card page does not name them; the stored list is unchanged. Etihad's post-June-2026 status could not be confirmed from Amex's own pages.",
         "Amex Green Card was closed to new applicants July 2026 and renamed Classic Green — no longer something a new applicant can sign up for; kept in this lineup list for historical/reference accuracy only."
       ]
     },
@@ -311,6 +395,7 @@
         "redemption": [
           "Cash back accrues as Reward Dollars",
           "Redeem as a statement credit",
+          "Deposit into an Amex High Yield Savings Account",
           "Redeem at Amazon.com checkout"
         ]
       },
@@ -324,30 +409,45 @@
       },
       "perks": [
         {
-          "name": "Disney Bundle credit",
+          "name": "Disney Streaming credit",
           "value": "up to $7/mo (~$84/yr)",
-          "note": "statement credit toward a qualifying Disney Bundle subscription; added 2026, reconfirm still active"
+          "note": "Statement credit for a subscription (bundles included) purchased at DisneyPlus.com, Hulu.com or Stream.ESPN.com; enrollment required, subject to auto-renewal"
         },
         {
           "name": "Purchase protection",
-          "value": "up to $10,000/item, $50,000/yr"
+          "value": "up to $1,000/purchase, $50,000/yr",
+          "note": "Covers theft and accidental damage for 90 days"
         },
         {
           "name": "Car rental loss and damage insurance"
         },
         {
-          "name": "Extended warranty"
-        },
-        {
           "name": "0% intro APR on purchases",
           "value": "15 months",
           "note": "then a variable rate applies"
+        },
+        {
+          "name": "Balance transfer offer",
+          "value": "Requests within the first 60 days of account opening",
+          "note": "Fees apply"
+        },
+        {
+          "name": "Foreign transaction fee",
+          "value": "2.7%"
+        },
+        {
+          "name": "Global Assist Hotline",
+          "value": "24/7 emergency assistance when 100+ miles from home"
+        },
+        {
+          "name": "Amex Special Ticket Access",
+          "note": "Presale and reserved tickets for select events"
         }
       ],
       "flags": [
-        "Foreign transaction fee (2.7%) sourced from a secondary comparison (CNBC), not independently pulled from Amex's own Rates & Fees table.",
         "Welcome bonus not captured — rotating promotional figure, re-verify at build time.",
-        "Disney Bundle credit is a relatively new addition (2026) — reconfirm it's still active before treating as permanent."
+        "The 0% intro APR length (15 months) is not shown in the text of Amex's card page — intro terms are shown at application, so that figure was not re-confirmed.",
+        "Extended warranty was removed 2026-11-24: Amex's current Blue Cash Everyday benefit list does not include it (the Preferred card does)."
       ]
     },
     {
@@ -393,6 +493,7 @@
         "redemption": [
           "Cash back accrues as Reward Dollars",
           "Redeem as a statement credit",
+          "Deposit into an Amex High Yield Savings Account",
           "Redeem at Amazon.com checkout"
         ]
       },
@@ -406,9 +507,9 @@
       },
       "perks": [
         {
-          "name": "Disney Bundle credit",
+          "name": "Disney Streaming credit",
           "value": "up to $10/mo (~$120/yr)",
-          "note": "statement credit toward a qualifying Disney Bundle subscription; added 2026, reconfirm still active"
+          "note": "Statement credit for a subscription (bundles included) purchased at DisneyPlus.com, Hulu.com or Stream.ESPN.com; enrollment required, subject to auto-renewal"
         },
         {
           "name": "Return protection",
@@ -416,11 +517,12 @@
         },
         {
           "name": "Purchase protection",
-          "value": "up to $10,000/item, $50,000/yr"
+          "value": "up to $1,000/purchase, $50,000/yr",
+          "note": "Covers theft and accidental damage for 90 days"
         },
         {
           "name": "Extended warranty",
-          "note": "adds one year to eligible manufacturer warranties"
+          "value": "adds up to 1 year (on warranties of 5 years or less), up to $10,000/item, $50,000/yr"
         },
         {
           "name": "Car rental loss and damage insurance"
@@ -429,12 +531,28 @@
           "name": "0% intro APR on purchases and balance transfers",
           "value": "12 months",
           "note": "then a variable rate applies"
+        },
+        {
+          "name": "Balance transfer offer",
+          "value": "Requests within the first 60 days of account opening",
+          "note": "Fees apply"
+        },
+        {
+          "name": "Foreign transaction fee",
+          "value": "2.7%"
+        },
+        {
+          "name": "Global Assist Hotline",
+          "value": "24/7 emergency assistance when 100+ miles from home"
+        },
+        {
+          "name": "Amex Special Ticket Access",
+          "note": "Presale and reserved tickets for select events"
         }
       ],
       "flags": [
-        "Foreign transaction fee (2.7%) sourced from a secondary comparison (CNBC), not independently pulled from Amex's own Rates & Fees table.",
         "Welcome bonus not captured — rotating promotional figure, re-verify at build time.",
-        "Disney Bundle credit is a relatively new addition (2026) — reconfirm it's still active before treating as permanent."
+        "The 0% intro APR length (12 months) is not shown in the text of Amex's card page — intro terms are shown at application, so that figure was not re-confirmed."
       ]
     },
     {
@@ -460,7 +578,7 @@
           },
           {
             "rate": "3x",
-            "category": "Dining (incl. takeout/delivery), gas & EV charging, vacation rentals, online groceries (excl. Target/Walmart/wholesale clubs), top streaming"
+            "category": "Dining (incl. takeout/delivery), gas stations, EV charging, vacation homes at top brands, online groceries (excl. Target/Walmart/wholesale clubs), top streaming"
           },
           {
             "rate": "2x",
@@ -469,6 +587,11 @@
           {
             "rate": "5x",
             "category": "Lyft rides (promo through 9/30/2027)"
+          },
+          {
+            "rate": "5x",
+            "category": "Peloton equipment/accessories over $150 (promo through 12/31/2027)",
+            "cap": "up to $5,000 in purchases"
           },
           {
             "rate": "1x",
@@ -517,31 +640,51 @@
         },
         {
           "name": "Apple TV subscription",
-          "value": "1 year complimentary, activate by 12/31/2026"
+          "value": "At least 12 months complimentary (~$180 value)",
+          "note": "Activate by 12/31/2026"
         },
         {
           "name": "DashPass (DoorDash) membership",
-          "value": "1 year complimentary + $10/mo promo credit"
+          "value": "Complimentary DashPass for 12 months or until 12/31/2029 (whichever is longer) + $10/mo promo on a non-restaurant order",
+          "note": "Activate by 12/31/2029"
         },
         {
           "name": "Trip cancellation/interruption insurance",
-          "value": "up to $20,000/trip"
+          "value": "up to $10,000/traveler, $20,000/trip"
         },
         {
           "name": "Trip delay reimbursement",
-          "value": "up to $500"
+          "value": "up to $500/traveler",
+          "note": "Delays of 12+ hours or an overnight stay"
         },
         {
           "name": "Baggage delay insurance",
-          "value": "$100/day x 5 days"
+          "value": "$100/day for up to 5 days",
+          "note": "Baggage delayed over 6 hours"
+        },
+        {
+          "name": "Lost luggage reimbursement",
+          "value": "up to $3,000/traveler"
+        },
+        {
+          "name": "Travel accident insurance",
+          "value": "up to $500,000",
+          "note": "Accidental death or dismemberment when fares are paid with the card"
+        },
+        {
+          "name": "Emergency evacuation and transportation",
+          "value": "up to $100,000",
+          "note": "Trips 100+ miles from home; new benefit"
         },
         {
           "name": "Primary auto rental CDW",
-          "value": "up to $60,000"
+          "value": "up to $60,000",
+          "note": "Most rental vehicles with an MSRP of $125,000 or less"
         },
         {
           "name": "Purchase protection",
-          "value": "120 days, up to $500/item"
+          "value": "120 days, up to $500/item",
+          "note": "Coverage period is 90 days for New York residents"
         },
         {
           "name": "No foreign transaction fees"
@@ -549,11 +692,20 @@
         {
           "name": "No lounge access",
           "note": "Reserve-only"
+        },
+        {
+          "name": "Extended warranty",
+          "value": "Adds 1 year to eligible U.S. warranties of 3 years or less"
+        },
+        {
+          "name": "Roadside assistance",
+          "note": "Service fees are billed to the card at dispatch"
         }
       ],
       "flags": [
-        "Hyatt 1:1 -> 4:3 transfer downgrade corroborated by secondary sources only (403s on primary articles) — recommend a manual check.",
-        "Welcome bonus fluctuates (60k baseline historically, spiked to 100k promo through 7/30/2026, back to 75k as of research date) — treat as volatile."
+        "World of Hyatt is listed as a transfer partner on Chase's own page, but the page does not state transfer ratios — the reported 1:1 → 4:3 downgrade is still secondary-sourced only, so it is left as a flagged note.",
+        "Welcome bonus confirmed on Chase's page as 75,000 points after $5,000 in the first 3 months, but it is a rotating offer — treat as volatile.",
+        "The ~1.25x Chase Travel redemption value is not stated on Chase's page (not re-confirmed)."
       ]
     },
     {
@@ -576,7 +728,7 @@
         "earningRates": [
           {
             "rate": "8x",
-            "category": "Chase Travel purchases"
+            "category": "All purchases through Chase Travel, including The Edit"
           },
           {
             "rate": "4x",
@@ -587,8 +739,12 @@
             "category": "Dining worldwide, incl. eligible delivery"
           },
           {
+            "rate": "5x",
+            "category": "Lyft rides (through 9/30/2027)"
+          },
+          {
             "rate": "10x",
-            "category": "Peloton hardware/accessories, capped at 50,000 points total"
+            "category": "Peloton equipment/accessories over $150 (through 12/31/2027), capped at 50,000 points total"
           },
           {
             "rate": "1x",
@@ -623,21 +779,18 @@
           ]
         },
         "coBrand": "Not a co-brand card.",
-        "other": "Complimentary IHG Platinum Elite through 12/31/2027; limited-time Marriott Bonvoy Gold Elite offer."
+        "other": "Complimentary IHG One Rewards Platinum Elite through 12/31/2027; $75,000 annual spend unlocks World of Hyatt Explorist and IHG Diamond Elite status."
       },
       "perks": [
         {
           "name": "Annual flexible travel credit",
-          "value": "$300/yr, auto-applied"
+          "value": "$300/yr, auto-applied",
+          "note": "Statement credit for travel purchases each account anniversary year; qualifying purchases do not earn points"
         },
         {
           "name": "The Edit hotel credit",
           "value": "up to $500/yr ($250/transaction cap, 2-night min)",
-          "note": "effective Jan 1, 2026"
-        },
-        {
-          "name": "Select luxury hotel chains credit",
-          "value": "up to $250 through 12/31/2026 (IHG, Montage, Pendry, Omni, Virgin, Minor, Pan Pacific)"
+          "note": "Up to $250 per prepaid booking with The Edit, up to $500/yr; two-night minimum. Also includes a $100 property credit, daily breakfast for two, Wi-Fi, a room upgrade and early check-in/late check-out"
         },
         {
           "name": "Global Entry / TSA PreCheck / NEXUS credit",
@@ -645,34 +798,59 @@
         },
         {
           "name": "Lounge access",
-          "value": "Chase Sapphire Lounge by The Club (+2 guests), Priority Pass (1,300+ lounges), Air Canada Maple Leaf Lounges"
+          "value": "Chase Sapphire Lounges by The Club (+2 guests), Priority Pass Select (1,300+ lounges), select Air Canada Maple Leaf Lounges and Cafés (eligible boarding pass)"
         },
         {
           "name": "Dining credit",
-          "value": "up to $300/yr via Exclusive Tables program"
+          "value": "up to $300/yr via Exclusive Tables program",
+          "note": "$150 Jan–Jun and $150 Jul–Dec at Sapphire Reserve Exclusive Tables restaurants on OpenTable"
         },
         {
           "name": "Apple TV + Apple Music",
-          "value": "complimentary through 6/22/2027 (~$288/yr)"
+          "value": "Complimentary for at least 12 months (~$324/yr value)",
+          "note": "Activate by 6/22/2027"
         },
         {
           "name": "DoorDash",
-          "value": "up to $300/yr credits + DashPass"
+          "value": "up to $35/mo in promos (~$420/yr) + 12-month DashPass",
+          "note": "$15 on any qualifying order plus two $10 promos for groceries/essentials; promos through 12/31/2029, activate DashPass by 12/31/2029"
         },
         {
           "name": "Lyft credits",
-          "value": "up to $120/yr through 9/30/2027"
+          "value": "$10/mo ($120/yr) through 9/30/2027",
+          "note": "In-app ride credits"
         },
         {
           "name": "StubHub/viagogo credits",
-          "value": "up to $300/yr"
+          "value": "up to $300/yr ($150 Jan–Jun, $150 Jul–Dec)",
+          "note": "Through 12/31/2027; activation required"
         },
         {
-          "name": "Travel Designer concierge service"
+          "name": "Peloton membership credits",
+          "value": "$10/mo ($120/yr) through 12/31/2027",
+          "note": "Eligible Peloton memberships; activation required"
+        },
+        {
+          "name": "IHG One Rewards Platinum Elite status",
+          "value": "Complimentary through 12/31/2027"
+        },
+        {
+          "name": "$75,000 annual spend benefits",
+          "value": "World of Hyatt Explorist, IHG Diamond Elite, $250 Shops at Chase credit, $500 Southwest Chase Travel credit, Southwest A-List",
+          "note": "Unlocked after $75,000 in purchases in a calendar year; apply for the rest of that year and the next"
+        },
+        {
+          "name": "Travel Designer concierge service",
+          "value": "Valued at up to $300 per trip"
         },
         {
           "name": "Trip cancellation/interruption insurance",
           "value": "up to $10,000/traveler, $20,000/trip"
+        },
+        {
+          "name": "Trip delay reimbursement",
+          "value": "up to $500/traveler",
+          "note": "Delays of 6+ hours or an overnight stay"
         },
         {
           "name": "Primary auto rental coverage",
@@ -680,15 +858,56 @@
         },
         {
           "name": "Purchase protection",
-          "value": "up to $10,000/item"
+          "value": "120 days, up to $10,000/item",
+          "note": "Coverage period is 90 days for New York residents"
         },
         {
           "name": "No foreign transaction fees"
+        },
+        {
+          "name": "Return protection",
+          "value": "up to $500/item, $1,000 per 12 months",
+          "note": "Within 90 days when the store will not accept the item"
+        },
+        {
+          "name": "Extended warranty",
+          "value": "Adds 1 year to eligible U.S. warranties of 3 years or less"
+        },
+        {
+          "name": "Lost luggage reimbursement",
+          "value": "up to $3,000/traveler"
+        },
+        {
+          "name": "Baggage delay insurance",
+          "value": "$100/day for up to 5 days",
+          "note": "Baggage delayed over 6 hours"
+        },
+        {
+          "name": "Travel accident insurance",
+          "value": "up to $1,000,000",
+          "note": "Accidental death or dismemberment when fares are paid with the card"
+        },
+        {
+          "name": "Emergency evacuation and transportation",
+          "value": "up to $100,000",
+          "note": "Trips 100+ miles from home"
+        },
+        {
+          "name": "Emergency medical and dental",
+          "value": "up to $2,500, $50 deductible",
+          "note": "Trips 100+ miles from home; covers you or an immediate family member"
+        },
+        {
+          "name": "Roadside assistance",
+          "value": "up to $50/incident, 4 times a year"
         }
       ],
       "flags": [
-        "This is the POST late-2024/2025 refresh version of the card — most lifestyle credits (DoorDash/Lyft/Apple/StubHub) date to that overhaul and many carry hard expiration dates (2026/2027) as time-limited promos, not permanent features.",
-        "The Edit hotel credit terms took effect Jan 1, 2026 — very recent, some older write-ups may show stale figures."
+        "Most lifestyle credits (DoorDash, Lyft, Peloton, Apple, StubHub) carry hard expiration dates (2026–2029) as time-limited promos, not permanent features.",
+        "The $250 select luxury hotel chains credit was removed 2026-11-24: it no longer appears in Chase's current benefit list (it was previously stored as valid through 12/31/2026).",
+        "The Marriott Bonvoy Gold Elite offer was removed from the card notes 2026-11-24 because Chase's page no longer lists it.",
+        "Chase's page lists the same 10 airline and 4 hotel transfer partners but does not state transfer ratios; the 1:1 Hyatt ratio is not confirmed on the page.",
+        "Welcome bonus on Chase's page is 100,000 points after $6,000 in the first 3 months — a rotating offer, not stored as a permanent feature."
       ]
     },
     {
@@ -743,8 +962,8 @@
         },
         {
           "name": "DashPass (DoorDash/Caviar) membership",
-          "value": "6 months complimentary",
-          "note": "activate by 12/31/2029; auto-renews at the then-current monthly rate unless cancelled"
+          "value": "6 months complimentary + $10 off once per quarter on a non-restaurant DoorDash order",
+          "note": "First activation between 2/1/2025 and 12/31/2029; auto-renews at the then-current monthly rate unless cancelled"
         },
         {
           "name": "Purchase protection",
@@ -763,6 +982,10 @@
           "value": "free credit score tracking + identity monitoring"
         },
         {
+          "name": "Zero liability protection",
+          "value": "No responsibility for unauthorized charges"
+        },
+        {
           "name": "Foreign transaction fee",
           "value": "3%",
           "note": "per secondary sources — not stated on Chase's Freedom Rise page"
@@ -770,8 +993,8 @@
       ],
       "flags": [
         "Aimed at people new to credit: Chase says having $250+ in a Chase checking or savings account improves approval odds, and extra ID verification (e.g. driver's license, Social Security card) may be requested after applying.",
-        "Foreign transaction fee (3%) comes from secondary sources; Chase's own Freedom Rise page doesn't state it either way — worth a manual check.",
-        "The $25 statement credit for enrolling in autopay is a rotating promo, not a permanent feature."
+        "Foreign transaction fee (3%) still comes from secondary sources; re-checked 2026-11-24 and Chase's Freedom Rise page still doesn't state it either way — worth a manual check.",
+        "The $25 statement credit for enrolling in autopay (within the first 3 months, stay enrolled 90 days) is a rotating promo, not a permanent feature."
       ]
     },
     {
@@ -835,8 +1058,8 @@
         },
         {
           "name": "DashPass (DoorDash/Caviar) membership",
-          "value": "6 months complimentary",
-          "note": "activate by 12/31/2029; auto-renews at the then-current monthly rate unless cancelled"
+          "value": "6 months complimentary + $10 off once per quarter on a non-restaurant DoorDash order",
+          "note": "First activation between 2/1/2025 and 12/31/2029; auto-renews at the then-current monthly rate unless cancelled"
         },
         {
           "name": "Purchase protection",
@@ -873,9 +1096,9 @@
         }
       ],
       "flags": [
-        "Foreign transaction fee (3%) comes from secondary sources; Chase's own Freedom Unlimited page doesn't state it. Freedom Flex dropped its fee in Sept 2026, so don't assume Unlimited did too — worth a manual check.",
+        "Foreign transaction fee (3%) still comes from secondary sources; re-checked 2026-11-24 and Chase's Freedom Unlimited page still doesn't state it. Freedom Flex dropped its fee in Sept 2026, so don't assume Unlimited did too — worth a manual check.",
         "Using Freedom points for airline/hotel transfers requires holding a Sapphire (or similar) card — this is from secondary sources, not Chase's Freedom Unlimited page.",
-        "Welcome bonus varies by source and over time ($200 on Chase's page at research time; $250–$300 reported elsewhere) — treat as volatile."
+        "Welcome bonus on Chase's page is $200 after $500 in the first 3 months — a rotating promo, treat as volatile."
       ]
     },
     {
@@ -953,8 +1176,8 @@
         },
         {
           "name": "DashPass (DoorDash/Caviar) membership",
-          "value": "6 months complimentary",
-          "note": "activate by 12/31/2029; auto-renews at the then-current monthly rate unless cancelled"
+          "value": "6 months complimentary + $10 off once per quarter on a non-restaurant DoorDash order",
+          "note": "First activation between 2/1/2025 and 12/31/2029; auto-renews at the then-current monthly rate unless cancelled"
         },
         {
           "name": "Purchase protection",
@@ -986,11 +1209,11 @@
         }
       ],
       "flags": [
-        "Rotating categories change every quarter. As of research time: Oct–Dec 2026 = grocery stores (excl. Walmart/Target), dining, and American Red Cross; Jan–Mar 2027 = grocery stores and top streaming services. Check the current quarter before relying on them.",
-        "The no-foreign-transaction-fee benefit took effect Sept 20, 2026 (per Chase's press release) — older write-ups still list a 3% fee.",
-        "Cell phone protection was reportedly removed the same day; that comes from secondary sources and isn't listed on Chase's page, so confirm before assuming either way.",
-        "Chase's release says 'Chase Freedom cardmembers' get Points Boost offers — worth confirming it applies to Flex specifically.",
-        "Welcome bonus is a rotating promo ($250 shown as a limited-time bump over $200 at research time) — treat as volatile."
+        "Rotating categories change every quarter. As of 2026-11-24 per Chase's page: Oct–Dec 2026 = grocery stores (excl. Walmart/Target), dining, and American Red Cross; Jan–Mar 2027 = top streaming services (activate from Dec 15, 2026). Check the current quarter before relying on them.",
+        "The no-foreign-transaction-fee benefit is now shown on Chase's Freedom Flex page (effective Sept 20, 2026) — older write-ups still list a 3% fee.",
+        "Cell phone protection is not listed on Chase's current Freedom Flex page, consistent with reports that it was dropped in Sept 2026.",
+        "Points Boost is from Chase's Sept 2026 press release ('Chase Freedom cardmembers'); it is not mentioned on the Freedom Flex page itself, so confirm it applies to Flex.",
+        "Welcome bonus on Chase's page is $200 after $500 in the first 3 months (the earlier $250 bump is gone) — a rotating promo, treat as volatile."
       ]
     },
     {
@@ -1078,7 +1301,8 @@
         },
         {
           "name": "Lounge access",
-          "value": "Capital One Lounges + 1,300+ Priority Pass lounges"
+          "value": "Capital One Lounges and Landings + Priority Pass (1,300+ lounges worldwide)",
+          "note": "Primary cardholder; Priority Pass enrollment required; subject to space availability"
         },
         {
           "name": "Global Entry / TSA PreCheck credit",
@@ -1086,16 +1310,36 @@
         },
         {
           "name": "Premier Collection hotel credit",
-          "value": "up to $100/stay"
+          "value": "up to $100/stay",
+          "note": "Premier Collection bookings via Capital One Travel; also daily breakfast for two, Wi-Fi and room upgrade/early check-in/late checkout when available"
         },
         {
           "name": "Lifestyle Collection hotel/rental credit",
-          "value": "up to $50/stay"
+          "value": "up to $50/stay",
+          "note": "Lifestyle Collection bookings via Capital One Travel; also Wi-Fi and upgrade/early check-in/late checkout when available"
         },
         {
           "name": "Cell phone protection",
           "value": "up to $800 reimbursement",
-          "note": "official page only, not independently cross-checked"
+          "note": "When the monthly phone bill is paid with the card"
+        },
+        {
+          "name": "Capital One Entertainment",
+          "value": "5x miles on Capital One Entertainment purchases + presale and VIP access"
+        },
+        {
+          "name": "The Cultivist membership",
+          "value": "50% off the Enthusiast membership for up to 2 years",
+          "note": "80+ museums; auto-renews at full price"
+        },
+        {
+          "name": "Hertz Gold Plus Rewards status upgrade",
+          "note": "Enrollment required through the Benefits tab"
+        },
+        {
+          "name": "Referral bonus",
+          "value": "up to 100,000 bonus miles",
+          "note": "When a referred friend or family member is approved"
         },
         {
           "name": "No foreign transaction fees"
@@ -1105,8 +1349,9 @@
         }
       ],
       "flags": [
-        "$800 cell phone protection, PRIOR subscription, and Cultivist discount sourced from official page only — worth a quick verification.",
-        "Welcome bonus (75,000 miles / $4,000 spend at research time) is a rotating promo, identical to base Venture's — re-check live page."
+        "Capital One's current Venture X page (checked 2026-11-24) no longer shows the $300 annual Capital One Travel credit, the 10,000-mile anniversary bonus, the Global Entry credit or the PRIOR subscription in its rendered text. The $300 credit and 10,000 miles appear only in leftover embedded page data (which also says $100, not $120, for the Global Entry/TSA credit), so they are kept but unconfirmed.",
+        "Capital One's page says miles transfer to '15+ travel loyalty programs' and does not itemize them; the stored partner list and ratios were not re-confirmed.",
+        "Welcome bonus (75,000 miles after $4,000 in 3 months at research time) is a rotating promo — re-check the live page."
       ]
     },
     {
@@ -1129,7 +1374,7 @@
         "earningRates": [
           {
             "rate": "5x",
-            "category": "Hotels, vacation rentals, rental cars, activities via Capital One Travel"
+            "category": "Hotels, vacation rentals and rental cars booked via Capital One Travel"
           },
           {
             "rate": "5x",
@@ -1169,7 +1414,26 @@
         },
         {
           "name": "Lifestyle Collection experience credit",
-          "value": "$50/stay"
+          "value": "$50/stay",
+          "note": "Every Lifestyle Collection booking; also room upgrades, early check-in and late checkout when available"
+        },
+        {
+          "name": "Price drop credit",
+          "value": "Travel credit for the difference",
+          "note": "If you find a better price on another site within 24 hours of booking an eligible flight, hotel or rental car"
+        },
+        {
+          "name": "Capital One Entertainment",
+          "value": "5x miles on Capital One Entertainment purchases + VIP packages and presales"
+        },
+        {
+          "name": "Extended warranty",
+          "note": "Extra warranty protection on eligible items purchased with the card"
+        },
+        {
+          "name": "Capital One Café discount",
+          "value": "50% off handcrafted beverages",
+          "note": "At any Capital One Café"
         },
         {
           "name": "Hertz Five Star status"
@@ -1178,10 +1442,12 @@
           "name": "No foreign transaction fees"
         },
         {
-          "name": "Travel accident insurance"
+          "name": "Travel accident insurance",
+          "note": "Automatic coverage for a covered loss when the fare is purchased with the card"
         },
         {
-          "name": "Auto rental collision damage waiver"
+          "name": "Auto rental collision damage waiver",
+          "note": "Covers damage from collision or theft for eligible rentals paid with the card"
         },
         {
           "name": "No lounge access, no annual travel credit, no anniversary bonus",
@@ -1189,7 +1455,8 @@
         }
       ],
       "flags": [
-        "Welcome bonus identical to Venture X at research time (75,000 miles/$4,000 spend) — rotating promo, re-check."
+        "Capital One's page shows a limited-time offer: $300 for hotel and vacation rental bookings through Capital One Travel in the first cardholder year plus 75,000 bonus miles after $4,000 in the first 3 months. Rotating promo — re-check the live page.",
+        "Capital One's page says miles transfer to '15+ travel loyalty programs' and does not itemize them; the partner list was not re-confirmed."
       ]
     },
     {
@@ -1261,9 +1528,10 @@
         }
       ],
       "flags": [
-        "'$200 in travel credits' headline appears to just be the sum of the two $100 credits, not a separate third credit — worth confirming display format.",
+        "Bank of America's own card page (checked 2026-11-24) renders its details with JavaScript, so only its metadata could be read. BofA's published metadata and comparison page corroborate the $95 fee, 2x travel/dining and 1.5x other earn, the up-to-$100 airline incidental credit and up-to-$100 TSA PreCheck/Global Entry credit, and 1 cent per point; the remaining figures were not re-verified.",
+        "'$200 in travel credits' headline on BofA's metadata is consistent with the sum of the two $100 credits rather than a separate third credit.",
         "Unclear whether the 20% pay-with-points airfare discount extends to this card or is Elite-exclusive; treat as Elite-only until confirmed.",
-        "BofA Rewards tier bonus percentages (25/50/75%) confirmed via secondary source, not fully re-verified against every slide of the official page."
+        "BofA Rewards tier bonus percentages (25/50/75%) come from a secondary source and BofA's press release, not re-verified against the card page."
       ]
     },
     {
@@ -1336,10 +1604,32 @@
         },
         {
           "name": "No foreign transaction fees"
+        },
+        {
+          "name": "Return protection",
+          "value": "up to $1,000/yr per account",
+          "note": "Per BofA's Premium Rewards Elite benefits guide PDF (undated; text only partly readable)"
+        },
+        {
+          "name": "Extended warranty protection",
+          "note": "Listed in BofA's Premium Rewards Elite benefits guide PDF; dollar terms weren't readable"
+        },
+        {
+          "name": "Purchase security",
+          "note": "Listed in BofA's Premium Rewards Elite benefits guide PDF; dollar terms weren't readable"
+        },
+        {
+          "name": "Lost luggage reimbursement and baggage delay insurance",
+          "note": "Listed in BofA's Premium Rewards Elite benefits guide PDF; dollar terms weren't readable"
+        },
+        {
+          "name": "Roadside Dispatch",
+          "note": "Listed in BofA's Premium Rewards Elite benefits guide PDF"
         }
       ],
       "flags": [
-        "BofA Rewards relationship-bonus tier percentages (25/50/75%) confirmed via secondary source only."
+        "Bank of America's own card page (checked 2026-11-24) renders its details with JavaScript, so only its metadata could be read. Only BofA's Premium Rewards Elite benefits guide PDF (undated, text only partly readable) could be read; it corroborates 2x travel/dining and 1.5x other earn, up to $300/yr in airline incidental credits, 20% airfare savings with points, 24/7 concierge and Hertz/Avis/National car rental benefits. The $150 lifestyle credit, Priority Pass terms and the $550 fee were not re-verified.",
+        "BofA Rewards relationship-bonus tier percentages (25/50/75%) come from a secondary source, not re-verified."
       ]
     },
     {
@@ -1410,7 +1700,7 @@
         }
       ],
       "flags": [
-        "Researched mostly from secondary sources (Bankrate, CNBC) because Bank of America's own card page loads its details with JavaScript and only confirmed the 1.5x flat rate, no expiration, and no annual fee — worth a manual check on the official page.",
+        "Bank of America's own card page (checked 2026-11-24) renders its details with JavaScript, so only its metadata could be read. It still confirms only the 1.5 points per $1 on all purchases and no expiration while the account is open; every other figure here comes from secondary sources (Bankrate, CNBC) — worth a manual check on the official page.",
         "The 3x rate applies only to travel booked through BofA Travel, not travel booked directly with airlines or hotels. Secondary sources describe the rest of the card as a flat 1.5x.",
         "Which Visa tier you get (Visa Signature or a lower tier) wasn't stated by BofA's own page, and secondary sources hedge — confirm which of the Visa benefits listed actually apply.",
         "Intro APR length differs by source and date (15 billing cycles on Bankrate's current review; an older CNBC review says 18 cycles for purchases). Variable APR ranges also differ across sources, so none is recorded here.",
@@ -1514,7 +1804,7 @@
         {
           "name": "Priority Pass Select membership",
           "value": "1,500+ lounges",
-          "note": "Citi values the membership at $469"
+          "note": "Citi values the annual membership at $469"
         },
         {
           "name": "American Airlines Admirals Club passes",
@@ -1530,7 +1820,7 @@
         },
         {
           "name": "Travel and shopping protection",
-          "note": "trip delay, enhanced trip cancellation/interruption, lost or damaged luggage, MasterRental car coverage, extended warranty, purchase assurance"
+          "note": "Per Citi: trip delay, enhanced trip cancellation/interruption, lost or damaged luggage, MasterRental car coverage, extended warranty and purchase assurance plus; dollar caps not verified"
         },
         {
           "name": "Authorized user fee",
@@ -1621,36 +1911,26 @@
       "perks": [
         {
           "name": "Annual hotel credit",
-          "value": "$100 off a single Citi Travel-booked stay of $500+, once/year"
+          "value": "$100 off a single Citi Travel-booked stay of $500+, once/year",
+          "note": "Once per calendar year, off a single stay of $500+ (excluding taxes and fees) booked through cititravel.com or 1-833-737-1288; applied instantly at booking"
+        },
+        {
+          "name": "Trip cancellation and trip interruption (common carrier)"
+        },
+        {
+          "name": "Trip delay"
+        },
+        {
+          "name": "Lost or damaged luggage"
+        },
+        {
+          "name": "MasterRental coverage (car rental)"
+        },
+        {
+          "name": "No authorized user fee"
         },
         {
           "name": "No foreign transaction fees"
-        },
-        {
-          "name": "Purchase protection",
-          "value": "up to $10,000/incident, $50,000/yr",
-          "note": "secondary source only"
-        },
-        {
-          "name": "Extended warranty",
-          "value": "+24 months, up to $10,000/item",
-          "note": "secondary source only"
-        },
-        {
-          "name": "Lyft credit",
-          "value": "$5/mo"
-        },
-        {
-          "name": "Instacart credit",
-          "value": "$10/mo"
-        },
-        {
-          "name": "Peacock credit",
-          "value": "$3/mo"
-        },
-        {
-          "name": "Trip cancellation/interruption, trip delay, baggage, rental car coverage",
-          "note": "existence confirmed, exact dollar caps not verified"
         },
         {
           "name": "No Global Entry/TSA PreCheck credit",
@@ -1658,9 +1938,10 @@
         }
       ],
       "flags": [
-        "Transfer partner list (15 airlines, 5 hotels) comes from Bankrate's program-wide list of Citi ThankYou partners; Citi's own card pages name only seven of them (American, JetBlue, Virgin Atlantic, Cathay Pacific, EVA Air, Choice, Leading Hotels) and say \"and others\" — confirm the full list on Citi's site.",
-        "Welcome bonus (60,000 pts/$4,000 spend at research time) is a rotating promo.",
-        "Several insurance benefit dollar caps unconfirmed."
+        "Citi's own page (checked 2026-11-24) lists four travel protections for this card — trip cancellation/interruption, trip delay, lost or damaged luggage and MasterRental car coverage — with no dollar caps; the caps weren't verified. It does not list purchase protection or extended warranty (those appear only on Strata Elite), and no Lyft, Instacart or Peacock credits.",
+        "Annual fee ($95), no foreign transaction fee and a 20.24%-28.24% variable APR are confirmed in the pricing footnote on Citi's own page.",
+        "Transfer partner list (15 airlines, 5 hotels) comes from Bankrate's program-wide list of Citi ThankYou partners; Citi's own card pages name only seven of them (American, JetBlue, Virgin Atlantic, Cathay, EVA Air, Choice, Leading Hotels) and say 'and others' — confirm the full list on Citi's site. The minimum transfer is 1,000 points.",
+        "Welcome bonus (60,000 pts/$4,000 spend at research time) is a rotating promo; Citi's page leaves the figure out of its readable text."
       ]
     },
     {
@@ -1755,7 +2036,7 @@
         {
           "name": "Foreign transaction fee",
           "value": "3%",
-          "note": "per Bankrate — not stated on Citi's own page"
+          "note": "Citi's pricing footnote confirms a percentage fee on foreign purchases but the percentage is not in its readable text; 3% per Bankrate"
         },
         {
           "name": "Self-select 3x category",
@@ -1774,9 +2055,9 @@
       ],
       "flags": [
         "No dollar bonus or APR range is recorded: the welcome bonus is a rotating promo (20,000 points after $1,000 in the first 3 months at research time) and variable APR ranges differed across sources.",
-        "The 3% foreign transaction fee and the 15-month intro APR come from Bankrate; Citi's own page leaves the figures out of its readable text — worth a manual check.",
+        "Citi's own page (checked 2026-11-24) confirms the $0 annual fee, no authorized user fee, a low intro APR on purchases and balance transfers, and a percentage fee on foreign purchases, but leaves the numbers out of its readable text — the 15-month intro APR and 3% fee come from Bankrate.",
         "No travel insurance or purchase protection is listed because Citi's page lists none for this card, not because it was positively confirmed absent.",
-        "Transfer partner list (15 airlines, 5 hotels) comes from Bankrate's program-wide list of Citi ThankYou partners; Citi's own card pages name only seven of them (American, JetBlue, Virgin Atlantic, Cathay Pacific, EVA Air, Choice, Leading Hotels) and say \"and others\" — confirm the full list on Citi's site."
+        "Transfer partner list (15 airlines, 5 hotels) comes from Bankrate's program-wide list of Citi ThankYou partners; Citi's own card pages name only seven of them and say 'and others' — confirm the full list on Citi's site."
       ]
     },
     {
@@ -1843,11 +2124,13 @@
       "perks": [
         {
           "name": "Annual airline credit",
-          "value": "$50/yr for a single $50+ airline purchase"
+          "value": "$50/yr for a single $50+ airline purchase",
+          "note": "One-time credit each year on your first airline purchase of $50+; in year one it is available at account opening"
         },
         {
           "name": "Cell phone protection",
-          "value": "up to $1,000/claim, $2,000/yr max, 2 claims/yr, $25 deductible"
+          "value": "up to $1,000/claim, $2,000/yr max, 2 claims/yr, $25 deductible",
+          "note": "$25 deductible, max 2 paid claims per 12 months; the monthly phone bill must be paid with the card"
         },
         {
           "name": "Auto rental collision damage waiver",
@@ -1866,6 +2149,29 @@
           "value": "$1,000,000 automatic"
         },
         {
+          "name": "Visa Signature Concierge",
+          "value": "24/7 for tickets, dining reservations and bookings"
+        },
+        {
+          "name": "Visa Signature Luxury Hotel Collection",
+          "value": "Benefits at select luxury properties when booked through Visa",
+          "note": "Booked on a Visa Luxury Hotel Collection site or through Visa Concierge"
+        },
+        {
+          "name": "Roadside Dispatch",
+          "value": "24/7 tow and service calls, no membership",
+          "note": "You pay the service provider; mileage over five miles is extra"
+        },
+        {
+          "name": "Emergency cash disbursement and card replacement",
+          "value": "Within 1-3 business days after issuer approval",
+          "note": "Cash advance fees and interest apply"
+        },
+        {
+          "name": "Travel and emergency assistance services",
+          "note": "Referral and assistance only; you pay for the services themselves"
+        },
+        {
           "name": "No foreign transaction fees"
         },
         {
@@ -1879,12 +2185,24 @@
         {
           "name": "Purchase protection/extended warranty",
           "note": "CONFLICTING — official Guide to Benefits omits these; some secondary sources claim they exist (possibly conflating with the newer Premier Autograph card). Treat as likely NOT included."
+        },
+        {
+          "name": "My Wells Fargo Deals",
+          "value": "Personalized merchant offers paid as account credits"
+        },
+        {
+          "name": "Autograph Card Exclusives",
+          "value": "Access to live-event tickets"
+        },
+        {
+          "name": "Points never expire while the account is open"
         }
       ],
       "flags": [
-        "Purchase protection/extended warranty status is genuinely unclear — flagged above.",
-        "Transfer partner list is secondary-source-only (official pages 404'd on fetch) — worth a manual check.",
-        "Welcome bonus (60,000 pts/$4,000 spend) is a rotating promo; don't confuse with the different 'Premier Autograph' card's 100,000-point offer."
+        "Purchase protection and extended warranty are not listed on Wells Fargo's own Autograph Journey page (checked 2026-11-24); some third-party sites claim they exist, possibly conflating this with the newer Premier Autograph card. Treat as likely NOT included.",
+        "Wells Fargo's page says points transfer to 'select travel loyalty programs, in any amount' without naming them; the stored partner list is secondary-sourced and wasn't re-confirmed.",
+        "The $20,000/account/yr trip cancellation cap and the $50,000 auto rental cap come from earlier research — Wells Fargo's page states only 'up to $15,000' and 'a maximum benefit amount applies'.",
+        "Welcome bonus (60,000 pts/$4,000 spend in 3 months, confirmed on Wells Fargo's page as of 2026-11-24) is a rotating promo; don't confuse it with the different 'Premier Autograph' card's 100,000-point offer."
       ]
     },
     {
@@ -1966,7 +2284,7 @@
         {
           "name": "0% intro APR",
           "value": "12 months on purchases",
-          "note": "variable APR after; the ongoing rate is a range that changes, so it isn't recorded here"
+          "note": "Then 18.74%, 24.74% or 28.74% variable APR per Wells Fargo; the rate depends on creditworthiness"
         },
         {
           "name": "No annual fee"
@@ -2012,11 +2330,11 @@
         }
       ],
       "flags": [
-        "Transfer partner list is secondary-sourced (point.me, AwardWallet, and others agree on these ten programs): Wells Fargo's own page just says \"select travel loyalty programs\" without naming them. The list has changed recently (Cathay Pacific and Wyndham were added in 2026), so confirm on Wells Fargo's site.",
+        "Transfer partner list is secondary-sourced (point.me, AwardWallet, and others agree on these ten programs): Wells Fargo's own page (checked 2026-11-24) says only 'select travel loyalty programs, in any amount'. The list has changed recently (Cathay Pacific and Wyndham were added in 2026), so confirm on Wells Fargo's site.",
         "Purchase protection and extended warranty aren't listed on Wells Fargo's page for this card. Bankrate's benefits guide lists extended warranty, while Cards and Points and HelloSafe say it isn't included, so treat it as likely NOT included until checked against the Guide to Benefits.",
         "CNBC's review table lists a 3% foreign transaction fee, but Wells Fargo's own page says there is none — the issuer's statement was used.",
-        "Welcome bonus (20,000 points after $1,000 in the first 3 months at research time) is a rotating promo, and Wells Fargo notes offers differ by marketing channel. It isn't stored as a fixed feature.",
-        "The ongoing variable APR, balance transfer terms, and the auto rental coverage cap weren't recorded."
+        "Welcome bonus (20,000 points after $1,000 in the first 3 months, confirmed on Wells Fargo's page as of 2026-11-24) is a rotating promo, and Wells Fargo notes offers differ by marketing channel. It isn't stored as a fixed feature.",
+        "The auto rental coverage cap and balance transfer terms weren't recorded."
       ]
     },
     {
@@ -2067,11 +2385,21 @@
       "perks": [
         {
           "name": "Cashback Match",
-          "value": "100% match of all cash back earned in year 1"
+          "value": "100% match of all cash back earned in year 1",
+          "note": "Unlimited dollar-for-dollar match of all cash back earned in the first 365 days, added automatically"
+        },
+        {
+          "name": "0% intro APR",
+          "value": "15 months on purchases and balance transfers",
+          "note": "Then 18.74%-28.74% variable APR; balance transfer fee applies; eligible customers only"
+        },
+        {
+          "name": "Lock your card",
+          "note": "Lock the card in the mobile app if it is misplaced, lost or stolen"
         },
         {
           "name": "Free FICO Score 8",
-          "note": "via CreditWise; checking it doesn't affect your credit"
+          "note": "Via CreditWise; checking it does not affect your credit"
         },
         {
           "name": "$0 fraud liability"
@@ -2096,11 +2424,18 @@
         },
         {
           "name": "US-based customer service"
+        },
+        {
+          "name": "Free Social Security number alerts",
+          "note": "Via CreditWise; available even without a Discover card"
         }
       ],
       "flags": [
-        "Foreign transaction fee ($0) corroborated by NerdWallet/CNBC/The Points Guy but not explicitly itemized on the official page text captured — worth a manual check of the Rates & Fees table.",
-        "Late fee amount ($0 first, up to $41 after) sourced from secondary aggregation, not independently pulled from Discover's Cardmember Agreement."
+        "Discover's card pages (checked 2026-11-24) now carry Capital One terms, privacy notice and CreditWise branding, so Discover and Capital One appear to be integrating; the issuer, network and benefit details beyond what the page states were not checked.",
+        "Discover's page confirms $0 fraud liability, card lock, CreditWise FICO Score 8 and Social Security number alerts, the 15-month 0% intro APR and the unlimited Cashback Match. It does not mention the foreign transaction fee, first-late-fee forgiveness, no penalty APR or customer service location, so those stored items were not re-confirmed from the official page.",
+        "Foreign transaction fee ($0) is corroborated by NerdWallet/CNBC/The Points Guy but not on Discover's page — worth a manual check of the Rates & Fees table.",
+        "Late fee amount ($0 first, up to $41 after) is from secondary aggregation, not Discover's Cardmember Agreement.",
+        "Welcome offer on the page ($200 statement credit after $500 in the first 3 months) is a rotating promo, not a permanent feature; the current quarter's 5% categories aren't shown in the page text."
       ]
     },
     {
@@ -2147,14 +2482,24 @@
       "perks": [
         {
           "name": "Miles Match",
-          "value": "100% match of all miles earned in year 1"
+          "value": "100% match of all miles earned in year 1",
+          "note": "Automatic mile-for-mile match of all miles earned in the first year; no signup, minimum spend or cap"
+        },
+        {
+          "name": "0% intro APR",
+          "value": "15 months on purchases and balance transfers",
+          "note": "Then 17.74%-26.74% variable APR; balance transfer fee applies"
+        },
+        {
+          "name": "Lock your card",
+          "note": "Lock the card in the mobile app if it is misplaced, lost or stolen"
         },
         {
           "name": "No foreign transaction fee"
         },
         {
           "name": "Free FICO Score 8",
-          "note": "via CreditWise"
+          "note": "Via CreditWise; checking it does not hurt your credit"
         },
         {
           "name": "$0 fraud liability"
@@ -2174,11 +2519,19 @@
         {
           "name": "No blackout dates on redemption",
           "note": "statement-credit based, not an airline award chart"
+        },
+        {
+          "name": "24/7 human customer service"
+        },
+        {
+          "name": "Free Social Security number alerts",
+          "note": "Via CreditWise; available even without a Discover card"
         }
       ],
       "flags": [
-        "Foreign transaction fee ($0) corroborated by secondary sources, not explicitly captured from official fine print.",
-        "Late fee policy assumed same as Discover it Cash Back (standard Discover-wide policy), not independently confirmed on this specific card's page."
+        "Discover's card pages (checked 2026-11-24) now carry Capital One terms, privacy notice and CreditWise branding, so Discover and Capital One appear to be integrating; details beyond what the page states were not checked.",
+        "The Discover it Miles URL now redirects to Discover's 'Travel Credit Card' page, which describes the same product: 1.5x miles on all purchases, 100 miles = $1, no expiration, a miles-for-miles match, and a 15-month 0% intro APR.",
+        "Discover's page does not mention the foreign transaction fee, first-late-fee forgiveness, no penalty APR or card freezing, so those stored items were not re-confirmed from the official page; $0 foreign fee is corroborated only by secondary sources."
       ]
     },
     {
@@ -2204,16 +2557,11 @@
         "earningRates": [
           {
             "rate": "3%",
-            "category": "Dining (default category)"
+            "category": "Your first choice of spend category, switchable quarterly (Dining, Entertainment, Gas, Grocery Stores or Travel)"
           },
           {
             "rate": "2%",
-            "category": "Grocery stores (default category)"
-          },
-          {
-            "rate": "Pick 2",
-            "category": "Cardholder can swap in 2 categories quarterly from Dining, Entertainment, Gas, Grocery Stores, Travel",
-            "note": "exact tiered rate for selected categories not fully itemized by research"
+            "category": "Your second choice of spend category, switchable quarterly (Dining, Entertainment, Gas, Grocery Stores or Travel)"
           },
           {
             "rate": "1%",
@@ -2236,7 +2584,8 @@
       "perks": [
         {
           "name": "0% intro APR",
-          "value": "12 billing cycles on purchases, 15 on balance transfers"
+          "value": "12 billing cycles on purchases, 15 on balance transfers",
+          "note": "Balance transfers must be completed within the first 90 days; variable APR of 18.74%-28.74% after, based on creditworthiness"
         },
         {
           "name": "Foreign transaction fee",
@@ -2252,8 +2601,9 @@
         }
       ],
       "flags": [
-        "Exact tiered rate for the 2 cardholder-selected quarterly categories wasn't fully itemized in research — confirm exact % before treating as final.",
-        "$200/$1,000-spend sign-up bonus is a rotating promotional offer, not a permanent feature."
+        "TD's own credit card page (checked 2026-11-24) describes TD Cash as '3-2-1% customizable Cash Back': 3% and 2% on two spend categories you choose and switch quarterly, 1% on other purchases. TD's page does not list the eligible categories — the list (Dining, Entertainment, Gas, Grocery Stores, Travel) and the superstore/warehouse-club exclusion come from earlier research and were not re-confirmed.",
+        "The 3% foreign transaction fee is not stated on TD's credit card hub page and was not re-confirmed.",
+        "$200 sign-up bonus after $1,000 spent in 90 days is confirmed on TD's page but is a rotating promotional offer, not a permanent feature."
       ]
     },
     {
@@ -2303,7 +2653,8 @@
       "perks": [
         {
           "name": "0% intro APR",
-          "value": "12 billing cycles on purchases, 15 on balance transfers"
+          "value": "15 billing cycles on balance transfers",
+          "note": "Transfers must be made within the first 90 days; TD's page lists no purchase intro offer. Variable APR of 18.74%-28.74% after, based on creditworthiness"
         },
         {
           "name": "Foreign transaction fee",
@@ -2323,9 +2674,10 @@
         }
       ],
       "flags": [
-        "The '1% + 1%' mechanic is conditional on redeeming into a TD deposit account — this is NOT an unconditional flat 2% card, a common point of confusion.",
-        "Sign-up bonus conflicts across sources: current official offer is $200 after $1,500 spend/90 days; an older press release cited $75 after $500 — treat $200/$1,500 as current, re-verify before publishing.",
-        "May not be available in all states per one secondary source — not independently confirmed which states."
+        "TD's credit card hub page now advertises Double Up as '2% unlimited Cash Back — no rotating spend categories, no caps or limits' without stating a condition. The stored '1% + 1% only when redeemed into a TD deposit account' mechanic comes from earlier research, and TD's individual Double Up page could not be read (it loads with JavaScript), so the condition is unconfirmed either way — check TD's card page before treating it as a flat 2%.",
+        "The $200 sign-up bonus after $1,500 spent in 90 days is now confirmed on TD's page (the older $75/$500 figure is stale) but is a rotating promo.",
+        "The 12-cycle purchase 0% intro APR stored earlier was removed: TD's page lists a 15-cycle 0% intro APR on balance transfers only.",
+        "The 3% foreign transaction fee, cell phone protection and other listed Visa benefits are not stated on TD's credit card hub page and were not re-confirmed. May not be available in all states per one secondary source."
       ]
     },
     {
@@ -2374,13 +2726,19 @@
         },
         {
           "name": "Monthly fee",
-          "value": "$10/mo ($1,000 limit) or $20/mo ($2,000 limit)"
+          "value": "$10/mo ($1,000 limit) or $20/mo ($2,000 limit)",
+          "note": "Charged every month whether or not you use the card and applied against your available credit"
         },
         {
-          "name": "No foreign transaction fee"
+          "name": "Predictable minimum payment",
+          "value": "$45 ($1,000 limit) or $70 ($2,000 limit)"
         },
         {
-          "name": "No cash advance, over-limit, or returned payment fee stated"
+          "name": "No foreign transaction fee",
+          "note": "TD lists no late payment or foreign transaction fees"
+        },
+        {
+          "name": "No late payment fee"
         },
         {
           "name": "Cell phone protection"
@@ -2393,8 +2751,8 @@
         }
       ],
       "flags": [
-        "Balance transfer fee could not be confirmed (source terms PDF was unreadable) — flag before publishing if this matters.",
-        "Zero-rewards claim is high confidence (two independent sources) but still worth a spot-check given how unusual this product structure is."
+        "Balance transfer fee could not be confirmed (the card agreement is not readable from TD's pages).",
+        "TD's credit card hub page (checked 2026-11-24) confirms this card has no interest and no rewards, just the $10/$20 monthly fee; cell phone protection, ID Navigator and Visa Zero Liability are not listed there and were not re-confirmed."
       ]
     },
     {
@@ -2463,12 +2821,37 @@
         {
           "name": "Instant issuance",
           "note": "virtual card number available in Wallet immediately upon approval on eligible iPhones"
+        },
+        {
+          "name": "Apple Card Monthly Installments",
+          "value": "Interest-free payments on Apple purchases",
+          "note": "3% Daily Cash on the full purchase price up front"
+        },
+        {
+          "name": "Booking.com Travel Credits",
+          "value": "2% in Booking.com Travel Credits on eligible stays and car rentals",
+          "note": "Booked via the Apple Card link on Booking.com; in addition to 3% Daily Cash"
+        },
+        {
+          "name": "Uber One free trial",
+          "value": "6 months",
+          "note": "Sign up through the Apple Card link using Apple Pay"
+        },
+        {
+          "name": "Hertz benefits",
+          "value": "5%+ off Pay Later base rates, free emergency roadside, discounted loss damage waiver, free additional driver",
+          "note": "Via the Rewards & Offers Hub in Wallet"
+        },
+        {
+          "name": "Apple Card Family",
+          "value": "Co-own an account or add family members",
+          "note": "Two partners can merge credit lines; participants 18+ can build their own credit history"
         }
       ],
       "flags": [
-        "Issuing bank is Goldman Sachs Bank USA as of today, but JPMorgan Chase announced a takeover of the Apple Card portfolio in Jan 2026 — a ~24-month transition is underway, not expected to complete until roughly early 2028. This is the fact most likely to go stale; re-check periodically.",
+        "Issuing bank is Goldman Sachs Bank USA on Apple's own page (checked 2026-11-24), which still names Goldman as the issuer and Mastercard as the network. JPMorgan Chase announced a takeover of the Apple Card portfolio in Jan 2026 (~24-month transition, not expected to complete until roughly early 2028) — Apple's page doesn't mention it, so re-check periodically.",
         "Apple Card Savings account APY not captured (rates change frequently) — check the live rate if needed.",
-        "The 3% merchant partner list is curated by Apple and known to change periodically."
+        "The 3% merchant partner list (Ace Hardware, Booking.com, ChargePoint, Duane Reade, Exxon Mobil, Hertz, Nike, Uber, Uber Eats, Walgreens) matches Apple's page today but is curated by Apple and known to change; merchant offers can change at any time."
       ]
     }
   ]
